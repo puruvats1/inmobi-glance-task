@@ -10,12 +10,37 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
 <link rel="stylesheet" href="styles.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="main.js" defer></script>
 </head>
 <body>
+<svg class="sprite" aria-hidden="true">
+<symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c1-3.5 3.5-5.5 6.5-5.5s5.5 2 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.8 3 2.5 3.5 5.2"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 17 17 3l4 4L7 21Z"/><path d="m7 13 2 2M10 10l2 2M13 7l2 2"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3c.8 5 4 8.2 9 9-5 .8-8.2 4-9 9-.8-5-4-8.2-9-9 5-.8 8.2-4 9-9Z"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 6 .4l3-3a4 4 0 0 0-5.7-5.7l-1.5 1.5M14 10a4 4 0 0 0-6-.4l-3 3a4 4 0 0 0 5.7 5.7l1.5-1.5"/></symbol>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.5 3.5 5.5 3.5 9s-1 6.5-3.5 9c-2.5-2.5-3.5-5.5-3.5-9S9.5 5.5 12 3Z"/></symbol>
+<symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16v-6a6 6 0 0 1 12 0v6l2 2H4ZM10 21h4"/></symbol>
+<symbol id="i-message" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4Z"/></symbol>
+<symbol id="i-smile" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8.5 14c1 1.4 2.1 2 3.5 2s2.500-.6 3.500-2M9 9.5v.5M15 9.5v.5"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6ZM9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2ZM13 10h5l3 3v3h-8"/><circle cx="6" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h15l-3.500-3.500M20 16H5l3.500 3.500"/></symbol>
+<symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="1.5"/><path d="m4 18 5-5 4 4 3-3 4 4"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.500 2"/></symbol>
+<symbol id="i-shirt" viewBox="0 0 24 24"><path d="m8 4-5 3 2 4 2-1v10h10V10l2 1 2-4-5-3c-.8 1.4-2.2 2-4 2s-3.200-.6-4-2Z"/></symbol>
+<symbol id="i-wallet" viewBox="0 0 24 24"><path d="M5 5h12v3M5 5a2 2 0 0 0 0 4h14a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2ZM16 14.500h1"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5ZM3 13.500l9 5 9-5"/></symbol>
+</svg>
 <a class="skip" href="#main">Skip to content</a>
 
 <nav class="rail" aria-label="Chapters">
@@ -24,9 +49,8 @@
   <a href="#focus">Focus</a>
   <a href="#decided">Decision</a>
   <a href="#mechanic">Mechanic</a>
-  <a href="#story">Story</a>
+  <a href="#flow">The flow</a>
   <a href="#assumptions">Assumptions</a>
-  <a href="#final">Final flow</a>
   <a href="#ideas">Other ideas</a>
   <a href="#links">Links</a>
 </nav>
@@ -42,7 +66,7 @@
       <h1>An AI stylist on the <span>lock screen</span></h1>
       <p class="lead">It suggests an outfit on you using your own photos, gets your friends' reactions and takes you to checkout.</p>
       <a class="btn" href="https://www.figma.com/proto/Ilck2R6vi2imSMxdX90EJ9/?node-id=22-2&amp;starting-point-node-id=22%3A2&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener">Play the prototype</a>
-      <a class="btn ghost" href="#final">See the screens</a>
+      <a class="btn ghost" href="#flow">See the flow</a>
     </div>
     <div class="fan" aria-hidden="true">
       <img src="img/hf-01-lock.png" alt="" class="f1">
@@ -59,9 +83,9 @@
   <h2 data-r>How did I <span>read the brief?</span></h2>
   <p class="lead" data-r>Take someone from "that's me" to "I'll buy it", starting at the lock screen. Before choosing anything, I broke down what I could play with. Purple is what I carried forward.</p>
   <div class="grid three">
-    <article class="card" data-r><h3>Moment</h3><ul class="chips"><li class="on">Friends' party</li><li>Festival</li><li>Wedding</li><li>New job</li><li>Date</li><li>Trip</li><li>Weather</li><li>Birthday</li><li>Location</li><li>New place</li><li>New baby</li></ul></article>
-    <article class="card" data-r><h3>His photos</h3><ul class="chips"><li class="on">Photos he uploads</li><li>Full body</li><li>Selfie</li></ul><h3 class="gap">How much changes</h3><ul class="chips"><li>Face on a model body</li><li class="on">Clothes on his own photo and pose</li></ul></article>
-    <article class="card" data-r><h3>Lock screen</h3><ul class="chips"><li class="on">Time</li><li class="on">Date</li><li class="on">Upcoming events</li><li class="on">Glance button</li><li>Weather</li><li>Camera</li></ul><h3 class="gap">Touch points</h3><ul class="chips"><li class="on">Lock screen</li><li class="on">App</li><li class="on">Buying</li></ul></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></span><h3>Moment</h3><ul class="chips"><li class="on">Friends' party</li><li>Festival</li><li>Wedding</li><li>New job</li><li>Date</li><li>Trip</li><li>Weather</li><li>Birthday</li><li>Location</li><li>New place</li><li>New baby</li></ul></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg></span><h3>His photos</h3><ul class="chips"><li class="on">Photos he uploads</li><li>Full body</li><li>Selfie</li></ul><h3 class="gap">How much changes</h3><ul class="chips"><li>Face on a model body</li><li class="on">Clothes on his own photo and pose</li></ul></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><h3>Lock screen</h3><ul class="chips"><li class="on">Time</li><li class="on">Date</li><li class="on">Upcoming events</li><li class="on">Glance button</li><li>Weather</li><li>Camera</li></ul><h3 class="gap">Touch points</h3><ul class="chips"><li class="on">Lock screen</li><li class="on">App</li><li class="on">Buying</li></ul></article>
   </div>
 </section>
 
@@ -83,9 +107,9 @@
     </figure>
   </div>
   <div class="grid three">
-    <article class="card" data-r><p class="lab">Situation</p><h3>House party on Saturday</h3><p>He needs a whole outfit that is comfy but cool, passes his friends and arrives in time.</p></article>
-    <article class="card" data-r><p class="lab">Problem</p><h3>He can't judge proportion online</h3><p>He wants 1:3, a boxy top ending at the belt over relaxed trousers. Stores clamp clothes on tall models, so the real length stays hidden. A study on online clothing also notes that people struggle to match their own body to a model.<sup><a href="#ref2">2</a></sup></p></article>
-    <article class="card" data-r><p class="lab">What he does today</p><h3>Shops with friends</h3><p>They share his vibe and can tell him from across the room where the hem falls.</p></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></span><p class="lab">Situation</p><h3>House party on Saturday</h3><p>He needs a whole outfit that is comfy but cool, passes his friends and arrives in time.</p></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg></span><p class="lab">Problem</p><h3>He can't judge proportion online</h3><p>He wants 1:3, a boxy top ending at the belt over relaxed trousers. Stores clamp clothes on tall models, so the real length stays hidden. A study on online clothing also notes that people struggle to match their own body to a model.<sup><a href="#ref2">2</a></sup></p></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><p class="lab">What he does today</p><h3>Shops with friends</h3><p>They share his vibe and can tell him from across the room where the hem falls.</p></article>
   </div>
 </section>
 
@@ -94,8 +118,8 @@
   <h2 data-r>What did I want <span>to focus on?</span></h2>
   <p class="lead" data-r>The group factor. In a store you try something, step out of the trial room, your people react and then you buy. Can we recreate that virtually?</p>
   <div class="split even">
-    <article class="card stat shaped" data-r><p class="lab">Secondary research</p><p class="big">Shoppers with friends and peers spent more and were willing to wait longer.</p><p>Four studies, two of them in the field.<sup><a href="#ref1">1</a></sup></p></article>
-    <article class="card" data-r><p class="lab">How I narrowed down</p>
+    <article class="card stat shaped" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-users"/></svg></span><p class="lab">Secondary research</p><p class="big">Shoppers with friends and peers spent more and were willing to wait longer.</p><p>Four studies, two of them in the field.<sup><a href="#ref1">1</a></sup></p></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></span><p class="lab">How I narrowed down</p>
       <ol class="narrow">
         <li><b>A sibling or a parent</b><span>Buying for children weakens "that's me".</span></li>
         <li><b>Gifting to friends</b><span>It needs a friend's photo, which is a consent problem.</span></li>
@@ -111,7 +135,7 @@
 <section class="wrap sec" id="decided">
   <h2 data-r>What did I <span>decide?</span></h2>
   <div class="card shaped decision" data-r>
-    <p class="big">A look of him on the lock screen, one deep Look page and his friends' reactions coming back to it.</p>
+    <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-target"/></svg></span><p class="big">A look of him on the lock screen, one deep Look page and his friends' reactions coming back to it.</p>
     <p>I went deep on the Look page because that's where he judges, changes and buys.</p>
   </div>
 
@@ -119,8 +143,8 @@
 
   <article class="pos" data-r>
     <div>
-      <p class="num">1</p>
-      <p class="ask">Why hand over a photo, and what makes it feel safe?</p>
+      <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-camera"/></svg></span>
+      <p class="ask">1 · Why hand over a photo, and what makes it feel safe?</p>
       <h3>He gets the outfit on himself, so the upload has to earn that.</h3>
       <dl>
         <dt>Why he would</dt><dd>First because he wants to try it. To win him over, it has to answer his problem, which is seeing how clothes look and fit on him. 2 or 3 photos do two jobs: the look is built from them and his own clothes show up in the Closet.</dd>
@@ -133,8 +157,8 @@
 
   <article class="pos" data-r>
     <div>
-      <p class="num">2</p>
-      <p class="ask">What if it doesn't look like him, or flatters more than the real fit?</p>
+      <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span>
+      <p class="ask">2 · What if it doesn't look like him, or flatters more than the real fit?</p>
       <h3>Build the likeness from his photo. Check the fit against his own clothes.</h3>
       <dl>
         <dt>Likeness</dt><dd>Using Glance, I saw my face placed on model bodies. It was uncanny in most angles and the face looked too big. People upload photos they like themselves in, so the look blends from his best photo and pose and we only enhance it. When the face render is weak, the lock screen shows the framed crop.</dd>
@@ -148,8 +172,8 @@
 
   <article class="pos" data-r>
     <div>
-      <p class="num">3</p>
-      <p class="ask">What can show on a public lock screen, and who decides?</p>
+      <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span>
+      <p class="ask">3 · What can show on a public lock screen, and who decides?</p>
       <h3>He decides how much of him shows. The system only steps in to show less.</h3>
       <dl>
         <dt>Who decides</dt><dd>Some people love having their face on the lock screen and some don't. So it's his toggle: face, or a framed crop that keeps the wow. Framed is preselected until he chooses and he can change it anytime.</dd>
@@ -163,8 +187,8 @@
 
   <article class="pos" data-r>
     <div>
-      <p class="num">4</p>
-      <p class="ask">How does it learn taste without every look feeling the same?</p>
+      <span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"/></svg></span>
+      <p class="ask">4 · How does it learn taste without every look feeling the same?</p>
       <h3>He starts by picking a character whose vibe feels like him.</h3>
       <dl>
         <dt>Why characters</dt><dd>People are quick at recognising a vibe. One tap gives a broad read of his taste and a head start, without asking him for specifics.</dd>
@@ -185,13 +209,13 @@
   <div class="card" data-r>
     <p class="lab">Main loop</p>
     <ol class="loop">
-      <li><b>Lock screen</b><span>One image, one line</span></li>
-      <li><b>Look page</b><span>Items, prices, buy</span></li>
-      <li class="on"><b>Share a link</b><span>Image attached</span></li>
-      <li class="on"><b>Friends react</b><span>In a browser</span></li>
-      <li class="on"><b>Reactions return</b><span>As mascots</span></li>
-      <li><b>Change it</b><span>Saved as a version</span></li>
-      <li class="end"><b>Buy</b><span>Arrives in time</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><b>Lock screen</b><span>One image, one line</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-shirt"/></svg><b>Look page</b><span>Items, prices, buy</span></li>
+      <li class="on"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg><b>Share a link</b><span>Image attached</span></li>
+      <li class="on"><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg><b>Friends react</b><span>In a browser</span></li>
+      <li class="on"><svg class="ic" aria-hidden="true"><use href="#i-smile"/></svg><b>Reactions return</b><span>As mascots</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg><b>Change it</b><span>Saved as a version</span></li>
+      <li class="end"><svg class="ic" aria-hidden="true"><use href="#i-bag"/></svg><b>Buy</b><span>Arrives in time</span></li>
     </ol>
     <p class="lab gap">Three ways back</p>
     <ul class="ways">
@@ -208,111 +232,154 @@
 
   <h3 class="subhead" data-r>What I considered</h3>
   <ul class="grid three">
-    <li class="card" data-r><h4>Leaving the app breaks the journey</h4><p>The wait can cool the decision. The link carries the image and the reactions return to the app.</p></li>
-    <li class="card" data-r><h4>Friends shouldn't need effort</h4><p>They open a browser and react to the outfit or to one item.</p></li>
-    <li class="card" data-r><h4>Anyone can see the lock screen</h4><p>Friends are told apart by mascot colour. No names and no long comments.</p></li>
-    <li class="card" data-r><h4>Consent</h4><p>He only shares his own look, and the shared image follows his face setting.</p></li>
-    <li class="card" data-r><h4>He may not notice replies</h4><p>A notification brings the image back so he remembers the context.</p></li>
-    <li class="card" data-r><h4>A normal user first</h4><p>No button is built only for a party. Sharing is one icon on the image.</p></li>
+    <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span><h4>Leaving the app breaks the journey</h4><p>The wait can cool the decision. The link carries the image and the reactions return to the app.</p></li>
+    <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></span><h4>Friends shouldn't need effort</h4><p>They open a browser and react to the outfit or to one item.</p></li>
+    <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span><h4>Anyone can see the lock screen</h4><p>Friends are told apart by mascot colour. No names and no long comments.</p></li>
+    <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span><h4>Consent</h4><p>He only shares his own look, and the shared image follows his face setting.</p></li>
+    <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg></span><h4>He may not notice replies</h4><p>A notification brings the image back so he remembers the context.</p></li>
+    <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg></span><h4>A normal user first</h4><p>No button is built only for a party. Sharing is one icon on the image.</p></li>
   </ul>
 </section>
 
-<!-- 7 STORY -->
-<section class="wrap sec" id="story">
+<!-- 7 THE FLOW -->
+<section class="wrap sec" id="flow">
   <h2 data-r>Arnesh's week, <span>one problem at a time</span></h2>
-  <p class="lead" data-r>I took the path where friends don't give a clear yes, because that's where he needs help.</p>
-  <ol class="week" data-r aria-label="Arnesh's week">
-    <li><b>Thursday</b><span>A look shows up on his lock screen</span></li>
-    <li><b>Asks</b><span>Friends want the top boxier</span></li>
-    <li><b>Swaps</b><span>Tries a tee he owns</span></li>
-    <li><b>Remembers</b><span>It has a stain</span></li>
-    <li><b>Friday</b><span>A similar one, in budget, arrives</span></li>
-    <li class="hit"><b>Saturday</b><span>House party</span></li>
-  </ol>
+  <p class="lead" data-r>I took the path where friends don't give a clear yes, because that's where he needs help. Scroll to play it through, from first glance to order.</p>
+  <p data-r><a class="btn top" href="https://www.figma.com/proto/Ilck2R6vi2imSMxdX90EJ9/?node-id=22-2&amp;starting-point-node-id=22%3A2&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener">Play the prototype</a></p>
 
-  <ol class="beats">
-    <li class="beat" data-r>
-      <div><p class="lab">1 · Thursday</p><h3>A look shows up</h3><p class="prob">He glances for two seconds, and others can see it.</p><p>The look gets the space. A suggestive line sparks the feeling without naming the party, and his calendar gives the context.</p></div>
-      <div class="ui" aria-hidden="true"><div class="u-clock">9:41</div><div class="u-serif">Easy is the whole point.</div><div class="u-cta"><span class="m xs"><i></i><i></i></span>See it on you</div><div class="u-cal"><b>House party</b>Sat, 9 pm</div></div>
-    </li>
-    <li class="beat" data-r>
-      <div><p class="lab">2 · He unlocks</p><h3>What goes on the first screen?</h3><p class="prob">Too many options lose a normal user.</p><p>Image, items, save, share and one primary action to buy. Refining sits in chips, which also show him what he can ask for.</p></div>
-      <div class="ui" aria-hidden="true"><div class="u-items"><span><i class="tee olive"></i>₹1,299</span><span><i class="trs"></i>₹1,799</span><span><i class="shoe"></i>₹2,499</span></div><div class="u-buy">Buy the look · ₹5,597</div><div class="u-chips"><span>Other angles</span><span>Add accessories</span><span>More like this</span></div></div>
-    </li>
-    <li class="beat" data-r>
-      <div><p class="lab">3 · A doubt</p><h3>Will it actually fit?</h3><p class="prob">A picture can't promise where a hem lands.</p><p>He measures a tee that already fits, with hand spans and his forearm. No tape needed.</p></div>
-      <div class="ui" aria-hidden="true"><div class="u-head">Collar to hem</div><div class="u-measure"><span class="spans"><i></i><i></i><i></i></span><i class="tee flat"></i></div><div class="u-step"><span>−</span><b>3½ hand spans</b><span>+</span></div><div class="u-buy">Save to my fit</div></div>
-    </li>
-    <li class="beat" data-r>
-      <div><p class="lab">4 · He asks</p><h3>How does he ask without losing the flow?</h3><p class="prob">His friends are in their chats, outside the app.</p><p>One tap sends a link with the image already attached. Whoever opens it can react in the browser.</p></div>
-      <div class="ui" aria-hidden="true"><div class="u-msg"><span class="u-thumb"></span><b>Cop or drop?</b><small>Tap to react</small></div><div class="u-chips pick"><span class="sel pop" style="--d:.2s">Cop</span><span class="pop" style="--d:.4s">Boxier?</span><span class="pop" style="--d:.6s">Drop</span></div></div>
-    </li>
-    <li class="beat" data-r>
-      <div><p class="lab">5 · Replies</p><h3>The room reacts</h3><p class="prob">Full comments on a public screen expose people.</p><p>One mascot per friend, in their own colour, with a word or two. The same colour sits on the item they reacted to.</p></div>
-      <div class="ui" aria-hidden="true">
-        <div class="u-react pop" style="--d:0s"><span class="m sm" style="--mc:#FF8A5C"><i></i><i></i></span><b style="--c:#FF8A5C">Cop</b></div>
-        <div class="u-react pop" style="--d:.35s"><span class="m sm" style="--mc:#7EE0A8"><i></i><i></i></span><b style="--c:#7EE0A8">Boxier?</b></div>
-        <div class="u-react pop" style="--d:.7s"><span class="m sm" style="--mc:#7CC4FF"><i></i><i></i></span><b style="--c:#7CC4FF">Fire</b></div>
+  <div class="story">
+    <ol class="steps">
+      <li class="step" data-show="s1" data-count="1 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span>1 · Thursday</p>
+        <h3>A look shows up</h3>
+        <p class="prob">He glances for two seconds, and others can see it.</p>
+        <p>The look gets the space. A suggestive line sparks the feeling without naming the party, and his calendar gives the context.</p>
+      </li>
+      <li class="step" data-show="s2" data-count="2 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-shirt"/></svg></span>2 · He unlocks</p>
+        <h3>What goes on the first screen?</h3>
+        <p class="prob">Too many options lose a normal user.</p>
+        <p>The image, the items, save, share and one primary action to buy. Refining sits in chips, which also show him what he can ask for.</p>
+      </li>
+      <li class="step" data-show="sside" data-count="Side path · lo-fi">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-ruler"/></svg></span>Side path · A doubt</p>
+        <h3>Will it actually fit?</h3>
+        <p class="prob">A picture can't promise where a hem lands.</p>
+        <p>He measures a tee that already fits him, with hand spans and his forearm. No tape needed.</p>
+      </li>
+      <li class="step" data-show="s3" data-count="3 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span>3 · He asks</p>
+        <h3>Sharing sits on the image</h3>
+        <p class="prob">His friends are in their chats, outside the app.</p>
+        <p>One tap sends a link with the image already attached.</p>
+      </li>
+      <li class="step" data-show="s4" data-count="4 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg></span>4 · In the chat</p>
+        <h3>They see it before they tap</h3>
+        <p>The look sits in the message itself, so the vibe check starts there.</p>
+      </li>
+      <li class="step" data-show="s5" data-count="5 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></span>5 · A friend reacts</p>
+        <h3>To the look, or to one item</h3>
+        <p>The link opens in a browser. They can react to the whole outfit or to one item.</p>
+      </li>
+      <li class="step" data-show="s6" data-count="6 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-smile"/></svg></span>6 · Replies</p>
+        <h3>The room reacts</h3>
+        <p class="prob">Full comments on a public screen expose people.</p>
+        <p>Each friend shows up as a mascot in their own colour with a word or two. No names.</p>
+      </li>
+      <li class="step" data-show="s7" data-count="7 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span>7 · Back in the app</p>
+        <h3>The reaction sits on the item</h3>
+        <p>The green dot on the tee is the friend who wanted it boxier. The swap mark tells him he can change it.</p>
+      </li>
+      <li class="step" data-show="s8" data-count="8 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg></span>8 · Swap</p>
+        <h3>He tries a tee he owns</h3>
+        <p class="prob">Friends want it boxier, and he already has one.</p>
+        <p>Tap the item and pick from yours or the shop. His clothes are detected from photos he uploaded.</p>
+      </li>
+      <li class="step" data-show="s9" data-count="9 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span>9 · New version</p>
+        <h3>Why versions instead of undo?</h3>
+        <p>Every change makes a new photo, which takes time to load. The mascot waits with him and the last version is a swipe away.</p>
+      </li>
+      <li class="step" data-show="s10" data-count="10 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg></span>10 · The stain</p>
+        <h3>He asks for something similar</h3>
+        <p class="prob">His tee is stained.</p>
+        <p>He types into one input bar. There is no chat thread.</p>
+      </li>
+      <li class="step" data-show="s11" data-count="11 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"/></svg></span>11 · Similar tees</p>
+        <h3>The answer lands on the page</h3>
+        <p>The mascot brings up similar tees under the look. If a request is unclear, it asks once.</p>
+      </li>
+      <li class="step" data-show="s12" data-count="12 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg></span>12 · Budget</p>
+        <h3>One number for the whole look</h3>
+        <p class="prob">He has a limit.</p>
+        <p>"Keep the look under ₹5,000." Each option shows the new total and the ones over budget fade.</p>
+      </li>
+      <li class="step" data-show="s13" data-count="13 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span>13 · Version 3</p>
+        <h3>The one he buys</h3>
+        <p>Three versions, a swipe apart. The budget stays on as a chip.</p>
+      </li>
+      <li class="step" data-show="s14" data-count="14 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></span>14 · Checkout</p>
+        <h3>Nothing left to figure out</h3>
+        <p class="prob">Delivery can miss the party.</p>
+        <p>Sizes come from his fit. He only ever saw items arriving before Saturday.</p>
+      </li>
+      <li class="step" data-show="s15" data-count="15 of 15">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></span>15 · Order placed</p>
+        <h3>See you Saturday</h3>
+        <p>The order is placed and arrives Friday, before the party.</p>
+      </li>
+    </ol>
+    <div class="stage">
+      <div class="phone">
+        <figure data-id="s1" class="on"><img src="img/hf-01-lock.png" alt="Lock screen with a framed look and a calendar reminder"></figure>
+        <figure data-id="s2"><img src="img/hf-02-look.png" alt="Look page with items and a buy button"></figure>
+        <figure data-id="sside"><img src="img/lf-measure-length.png" alt="Measuring a tee in hand spans" loading="lazy"></figure>
+        <figure data-id="s3"><img src="img/hf-03-share.png" alt="Share sheet" loading="lazy"></figure>
+        <figure data-id="s4"><img src="img/hf-04-chat.png" alt="The link in a chat" loading="lazy"></figure>
+        <figure data-id="s5"><img src="img/hf-05-friend.png" alt="A friend reacting in the browser" loading="lazy"></figure>
+        <figure data-id="s6"><img src="img/hf-06-lock-reactions-bg.png" alt="Lock screen with reactions" loading="lazy"><span class="m ov pop orange" style="--x:7.78%;--y:37.5%;--w:12.22%;--d:0s"><i></i><i></i></span><span class="bub pop" style="--x:22.2%;--y:36.5%;--c:#FF8A5C;--d:.15s">Cop</span><span class="m ov pop green" style="--x:6.11%;--y:48.75%;--w:12.22%;--d:.35s"><i></i><i></i></span><span class="bub pop" style="--x:20.6%;--y:47.75%;--c:#7EE0A8;--d:.5s">Boxier?</span><span class="m ov pop blue" style="--x:8.33%;--y:60%;--w:12.22%;--d:.7s"><i></i><i></i></span><span class="bub pop" style="--x:22.8%;--y:59%;--c:#7CC4FF;--d:.85s">Fire</span></figure>
+        <figure data-id="s7"><img src="img/hf-07-look-reactions.png" alt="A reaction pinned on the tee" loading="lazy"></figure>
+        <figure data-id="s8"><img src="img/hf-08-swap.png" alt="Swap sheet with his own clothes" loading="lazy"></figure>
+        <figure data-id="s9"><img src="img/hf-09-loading-bg.png" alt="A new version loading" loading="lazy"><span class="m ov bob" style="--x:32.22%;--y:30%;--w:24.44%"><i></i><i></i></span></figure>
+        <figure data-id="s10"><img src="img/hf-10-ask.png" alt="Asking for similar tees" loading="lazy"></figure>
+        <figure data-id="s11"><img src="img/hf-11-similar.png" alt="Similar tees under the look" loading="lazy"></figure>
+        <figure data-id="s12"><img src="img/hf-12-budget.png" alt="Options within budget" loading="lazy"></figure>
+        <figure data-id="s13"><img src="img/hf-13-v3.png" alt="Version three of the look" loading="lazy"></figure>
+        <figure data-id="s14"><img src="img/hf-14-checkout.png" alt="Checkout" loading="lazy"></figure>
+        <figure data-id="s15"><img src="img/hf-15-done-bg.png" alt="Order placed" loading="lazy"><span class="m ov hop" style="--x:9.44%;--y:59.75%;--w:17.78%"><i></i><i></i></span></figure>
       </div>
-    </li>
-    <li class="beat" data-r>
-      <div><p class="lab">6 · Swap</p><h3>He tries a tee he owns</h3><p class="prob">Friends want it boxier, and he already has one.</p><p>Tap the item and pick from yours or the shop. His clothes are detected from photos he uploaded.</p></div>
-      <div class="ui" aria-hidden="true"><div class="u-tabs"><span class="sel">Yours</span><span>Shop</span></div><div class="u-items"><span class="sel"><i class="tee white"></i>White boxy</span><span><i class="tee black"></i>Black</span><span><i class="tee grey"></i>Overshirt</span></div></div>
-    </li>
-    <li class="beat" data-r>
-      <div><p class="lab">7 · The stain</p><h3>He asks for something similar</h3><p class="prob">His tee is stained and he has a budget.</p><p>An input bar, no chat. The mascot makes the change on the page. If a request is unclear, it asks once.</p></div>
-      <div class="ui" aria-hidden="true"><div class="u-say"><span class="m sm"><i></i><i></i></span>Like your white tee</div><div class="u-items"><span><i class="tee white"></i>₹699</span><span><i class="tee cream"></i>₹649</span><span class="dim"><i class="tee grey"></i>₹999</span></div><div class="u-input">Keep the look under ₹5,000</div></div>
-    </li>
-    <li class="beat" data-r>
-      <div><p class="lab">8 · Friday</p><h3>He buys the version he likes</h3><p class="prob">Changes pile up, and delivery can miss the party.</p><p>Each change is a version with its own photo and price that he can swipe to. Only items arriving in time are shown.</p></div>
-      <div class="ui" aria-hidden="true"><div class="u-vers"><span></span><span></span><span class="sel"></span></div><div class="u-head">Version 3 of 3</div><div class="u-line"><span>Arrives</span><b>Fri, before the party</b></div><div class="u-buy">Buy the look</div></div>
-    </li>
-  </ol>
+      <div class="progress" aria-hidden="true"><span class="bar"><i></i></span><b>1 of 15</b></div>
+    </div>
+  </div>
+
+  <div class="grid three mt">
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><h3>Lock screen</h3><p>One image, one line, one action. The crop hides his face, the line stays suggestive and the calendar gives context. Reactions come back as mascot colours.</p></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><h3>App</h3><p>I went deep on the Look page. Buying comes first, refining sits in chips and one input bar. Each change is a version he can swipe to. Fit is checked against his measurements.</p></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span><h3>Prototype</h3><p>From first glance to order, on the path without a clear yes. That's where the design has the most to do.</p></article>
+  </div>
 </section>
 
 <!-- 8 ASSUMPTIONS -->
 <section class="wrap sec" id="assumptions">
   <h2 data-r>What did <span>I assume?</span></h2>
   <ul class="grid three">
-    <li class="card shaped note" data-r>AI can get his face right most of the time with 2 or 3 photos.</li>
-    <li class="card shaped note" data-r>People upload photos in which they like how they look.</li>
-    <li class="card shaped note" data-r>The app can read the event from his calendar.</li>
-    <li class="card shaped note" data-r>His own clothes can be detected in those photos.</li>
-    <li class="card shaped note" data-r>Delivery dates are known, so only items arriving in time are shown.</li>
-    <li class="card shaped note" data-r>Photos and products here are AI-generated stand-ins for real listings.</li>
+    <li class="card shaped note" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-smile"/></svg></span>AI can get his face right most of the time with 2 or 3 photos.</li>
+    <li class="card shaped note" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-image"/></svg></span>People upload photos in which they like how they look.</li>
+    <li class="card shaped note" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></span>The app can read the event from his calendar.</li>
+    <li class="card shaped note" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-shirt"/></svg></span>His own clothes can be detected in those photos.</li>
+    <li class="card shaped note" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></span>Delivery dates are known, so only items arriving in time are shown.</li>
+    <li class="card shaped note" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"/></svg></span>Photos and products here are AI-generated stand-ins for real listings.</li>
   </ul>
-</section>
-
-<!-- 9 FINAL FLOW -->
-<section class="wrap sec" id="final">
-  <h2 data-r>The <span>final flow</span></h2>
-  <p class="lead" data-r>15 screens, from first glance to order.</p>
-  <p data-r><a class="btn top" href="https://www.figma.com/proto/Ilck2R6vi2imSMxdX90EJ9/?node-id=22-2&amp;starting-point-node-id=22%3A2&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener">Play the prototype</a></p>
-  <ol class="screens">
-    <li data-r><div class="shot"><img src="img/hf-01-lock.png" alt="Lock screen with a framed look" loading="lazy"></div><b>1 · Lock screen</b><span>One image, one line, one action</span></li>
-    <li data-r><div class="shot"><img src="img/hf-02-look.png" alt="Look page with items and a buy button" loading="lazy"></div><b>2 · The look</b><span>Full look after unlock</span></li>
-    <li data-r><div class="shot"><img src="img/hf-03-share.png" alt="Share sheet" loading="lazy"></div><b>3 · Share</b><span>A link with the image</span></li>
-    <li data-r><div class="shot"><img src="img/hf-04-chat.png" alt="The link in a chat" loading="lazy"></div><b>4 · In the chat</b><span>Seen before they tap</span></li>
-    <li data-r><div class="shot"><img src="img/hf-05-friend.png" alt="Friend reacting in the browser" loading="lazy"></div><b>5 · Friend reacts</b><span>To the look or one item</span></li>
-    <li data-r><div class="shot"><img src="img/hf-06-lock-reactions-bg.png" alt="Lock screen with reactions" loading="lazy">
-      <span class="m ov pop orange" style="--x:7.78%;--y:37.5%;--w:12.22%;--d:0s"><i></i><i></i></span><span class="bub pop" style="--x:22.2%;--y:36.5%;--c:#FF8A5C;--d:.15s">Cop</span>
-      <span class="m ov pop green" style="--x:6.11%;--y:48.75%;--w:12.22%;--d:.35s"><i></i><i></i></span><span class="bub pop" style="--x:20.6%;--y:47.75%;--c:#7EE0A8;--d:.5s">Boxier?</span>
-      <span class="m ov pop blue" style="--x:8.33%;--y:60%;--w:12.22%;--d:.7s"><i></i><i></i></span><span class="bub pop" style="--x:22.8%;--y:59%;--c:#7CC4FF;--d:.85s">Fire</span></div><b>6 · Reactions back</b><span>On his lock screen</span></li>
-    <li data-r><div class="shot"><img src="img/hf-07-look-reactions.png" alt="Reaction pinned on the tee" loading="lazy"></div><b>7 · On the item</b><span>The reaction sits on the tee</span></li>
-    <li data-r><div class="shot"><img src="img/hf-08-swap.png" alt="Swap sheet with his own clothes" loading="lazy"></div><b>8 · Swap</b><span>His own clothes first</span></li>
-    <li data-r><div class="shot"><img src="img/hf-09-loading-bg.png" alt="New version loading" loading="lazy"><span class="m ov bob" style="--x:32.22%;--y:30%;--w:24.44%"><i></i><i></i></span></div><b>9 · New version</b><span>The mascot waits with him</span></li>
-    <li data-r><div class="shot"><img src="img/hf-10-ask.png" alt="Asking for similar tees" loading="lazy"></div><b>10 · Ask</b><span>One input bar</span></li>
-    <li data-r><div class="shot"><img src="img/hf-11-similar.png" alt="Similar tees under the look" loading="lazy"></div><b>11 · Similar tees</b><span>The answer on the page</span></li>
-    <li data-r><div class="shot"><img src="img/hf-12-budget.png" alt="Options within budget" loading="lazy"></div><b>12 · Budget</b><span>One number for the look</span></li>
-    <li data-r><div class="shot"><img src="img/hf-13-v3.png" alt="Version three of the look" loading="lazy"></div><b>13 · Version 3</b><span>The one he buys</span></li>
-    <li data-r><div class="shot"><img src="img/hf-14-checkout.png" alt="Checkout" loading="lazy"></div><b>14 · Checkout</b><span>Sizes from his fit</span></li>
-    <li data-r><div class="shot"><img src="img/hf-15-done-bg.png" alt="Order placed" loading="lazy"><span class="m ov hop" style="--x:9.44%;--y:59.75%;--w:17.78%"><i></i><i></i></span></div><b>15 · Done</b><span>Arrives Friday</span></li>
-  </ol>
-  <div class="grid three mt">
-    <article class="card" data-r><h3>Lock screen</h3><p>One image, one line, one action. The crop hides his face, the line stays suggestive and the calendar gives context. Reactions come back as mascot colours.</p></article>
-    <article class="card" data-r><h3>App</h3><p>I went deep on the Look page. Buying comes first, refining sits in chips and one input bar. Each change is a version he can swipe to. Fit is checked against his measurements.</p></article>
-    <article class="card" data-r><h3>Prototype</h3><p>From first glance to order, on the path without a clear yes. That's where the design has the most to do.</p></article>
-  </div>
 </section>
 
 <!-- 10 OTHER IDEAS -->
