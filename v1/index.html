@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Will this top end at his belt? · AI stylist on the lock screen</title>
+<meta name="description" content="A design exercise on an AI stylist on the lock screen, for a college student who can't tell where a top will end on him.">
+<meta name="theme-color" content="#000000">
+<!-- Work in progress: kept out of search results. Remove this line to let the page be indexed. -->
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Manrope:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script src="main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<nav class="rail" aria-label="Chapters">
+  <a href="#arnesh">Arnesh</a>
+  <a href="#flow">The flow</a>
+  <a href="#deep">Going deep</a>
+  <a href="#around">Around it</a>
+  <a href="#questions">Four questions</a>
+  <a href="#shifts">Direction</a>
+  <a href="#parked">Parked</a>
+</nav>
+
+<header class="wrap hero">
+  <div class="meta">
+    <p><b>Glance design task</b><span> · AI stylist on the lock screen</span></p>
+    <p class="me"><b>Puru Vats</b></p>
+  </div>
+  <div class="hero-main">
+    <div class="hero-copy">
+      <h1>Will this top end <span>at his belt?</span></h1>
+      <p class="lead">An AI stylist on the lock screen that suggests a look on Arnesh, from his own photos, and lets his friends weigh in before he buys.</p>
+    </div>
+    <div class="fan" aria-hidden="true">
+      <img src="../img/hf-01-lock.png" alt="" class="f1">
+      <img src="../img/hf-02-look.png" alt="" class="f2">
+      <img src="../img/hf-13-v3.png" alt="" class="f3">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ARNESH -->
+  <section class="wrap sec intro" id="arnesh">
+    <div>
+      <h2 data-r>Meet <span>Arnesh</span></h2>
+      <p class="lead" data-r>He's 20, a second year college student who likes low-effort, relaxed streetwear. He has a house party on Saturday.</p>
+      <p class="p" data-r>Proportions make or break his fits. He wants 1:3, a boxy top ending at the belt over relaxed trousers. Stores clamp clothes on tall models, so the real length stays hidden. That's why he shops with friends who can check the hem from across the room.</p>
+    </div>
+    <figure class="hem card" data-r>
+      <svg viewBox="0 0 440 340" role="img" aria-labelledby="hemt">
+        <title id="hemt">Two figures with the same belt line. On the first the boxy top ends at the belt. On the second it ends well below it.</title>
+        <line class="belt" x1="24" y1="160" x2="416" y2="160"/>
+        <g transform="translate(60 0)">
+          <circle class="skin" cx="60" cy="42" r="22"/>
+          <path class="top ok" d="M30 70h60l26 24-14 20-12-9v55H30v-55l-12 9L4 94z"/>
+          <path class="legs" d="M32 166h56l12 128H68L60 200l-8 94H20z"/>
+          <text x="60" y="326" text-anchor="middle">What he wants</text>
+        </g>
+        <g transform="translate(260 0)">
+          <circle class="skin" cx="60" cy="42" r="22"/>
+          <path class="legs" d="M32 166h56l12 128H68L60 200l-8 94H20z"/>
+          <path class="top low" d="M30 70h60l26 24-14 20-12-9v100H30V105l-12 9L4 94z"/>
+          <text x="60" y="326" text-anchor="middle">What might arrive</text>
+        </g>
+      </svg>
+      <figcaption>A model photo doesn't tell him which one he'll get.</figcaption>
+    </figure>
+  </section>
+
+  <section class="wrap">
+    <ol class="week" data-r aria-label="Arnesh's week">
+      <li><b>Thursday</b><span>A look shows up on his lock screen</span></li>
+      <li><b>Asks</b><span>Two friends want the top boxier</span></li>
+      <li><b>Swaps</b><span>Tries a tee he already owns</span></li>
+      <li><b>Remembers</b><span>It has a stain</span></li>
+      <li><b>Friday</b><span>A similar one, in budget, arrives</span></li>
+      <li class="hit"><b>Saturday</b><span>House party</span></li>
+    </ol>
+  </section>
+
+  <!-- MAIN FLOW -->
+  <section class="wrap sec" id="flow">
+    <h2 data-r>First glance <span>to paying</span></h2>
+    <p class="lead" data-r>I took the path where friends don't give a clear yes, because that's where he needs help.</p>
+
+    <div class="story">
+      <ol class="steps">
+        <li class="step" data-show="s1"><p class="lab">1 · Lock screen</p><h3>One image, one line, one action</h3><p>The look gets the most space. The line on it is suggestive and never names the party, the calendar reminder gives that context.</p></li>
+        <li class="step" data-show="s2"><p class="lab">2 · The look</p><h3>That's me</h3><p>He unlocks and sees the full look, face included. Items sit on the right with prices and buying is one button.</p></li>
+        <li class="step" data-show="s3"><p class="lab">3 · Ask friends</p><h3>Share sits on the image</h3><p>One tap sends a link with the image already attached.</p></li>
+        <li class="step" data-show="s4"><p class="lab">4 · In the chat</p><h3>They see it before they tap</h3><p>Friends see the look in the message itself, before they tap.</p></li>
+        <li class="step" data-show="s5"><p class="lab">5 · A friend reacts</p><h3>To the look, or to one piece</h3><p>The link opens in a browser. They can react to the whole outfit or to one item.</p></li>
+        <li class="step" data-show="s6"><p class="lab">6 · Reactions back</p><h3>The trial room, on his lock screen</h3><p>Each friend shows up as a mascot in their own colour with one or two words. No full comments.</p></li>
+        <li class="step" data-show="s7"><p class="lab">7 · Back in the app</p><h3>The reaction sits on the piece</h3><p>The green dot on the tee is the friend who wanted it boxier. The swap mark tells him he can change it.</p></li>
+        <li class="step" data-show="s8"><p class="lab">8 · Swap the top</p><h3>His own clothes first</h3><p>He can switch to something he already owns. These come from photos he has uploaded, so he tries his white boxy tee.</p></li>
+        <li class="step" data-show="s9"><p class="lab">9 · A new version</p><h3>Versions, not undo</h3><p>The new photo takes time to load, so the mascot stays on it. He can swipe back to the last version.</p></li>
+        <li class="step" data-show="s10"><p class="lab">10 · The stain</p><h3>His tee has a stain</h3><p>So he asks for similar ones.</p></li>
+        <li class="step" data-show="s11"><p class="lab">11 · Similar tees</p><h3>The answer lands on the page</h3><p>No text reply. The mascot appears on the page and brings up similar tees.</p></li>
+        <li class="step" data-show="s12"><p class="lab">12 · Within budget</p><h3>One number for the whole look</h3><p>"Keep the look under ₹5,000." Each option shows the new total and the ones over budget fade.</p></li>
+        <li class="step" data-show="s13"><p class="lab">13 · Version 3</p><h3>The one he buys</h3><p>He now has three versions to swipe between. The budget stays on as a chip.</p></li>
+        <li class="step" data-show="s14"><p class="lab">14 · Checkout</p><h3>Nothing left to figure out</h3><p>Sizes come from his fit. He only ever saw items that arrive before Saturday.</p></li>
+        <li class="step" data-show="s15"><p class="lab">15 · Done</p><h3>See you Saturday</h3><p>Arrives Friday.</p></li>
+      </ol>
+
+      <div class="stage" aria-hidden="true">
+        <div class="phone">
+          <figure data-id="s1" class="on"><img src="../img/hf-01-lock.png" alt=""></figure>
+          <figure data-id="s2"><img src="../img/hf-02-look.png" alt=""></figure>
+          <figure data-id="s3"><img src="../img/hf-03-share.png" alt=""></figure>
+          <figure data-id="s4"><img src="../img/hf-04-chat.png" alt=""></figure>
+          <figure data-id="s5"><img src="../img/hf-05-friend.png" alt=""></figure>
+          <figure data-id="s6"><img src="../img/hf-06-lock-reactions-bg.png" alt="">
+            <span class="m pop orange" style="--x:7.78%;--y:37.5%;--w:12.22%;--d:0s"><i></i><i></i></span><span class="bub pop" style="--x:22.2%;--y:36.5%;--c:#FF8A5C;--d:.15s">Cop</span>
+            <span class="m pop green" style="--x:6.11%;--y:48.75%;--w:12.22%;--d:.35s"><i></i><i></i></span><span class="bub pop" style="--x:20.6%;--y:47.75%;--c:#7EE0A8;--d:.5s">Boxier?</span>
+            <span class="m pop blue" style="--x:8.33%;--y:60%;--w:12.22%;--d:.7s"><i></i><i></i></span><span class="bub pop" style="--x:22.8%;--y:59%;--c:#7CC4FF;--d:.85s">Fire</span>
+          </figure>
+          <figure data-id="s7"><img src="../img/hf-07-look-reactions.png" alt=""></figure>
+          <figure data-id="s8"><img src="../img/hf-08-swap.png" alt=""></figure>
+          <figure data-id="s9"><img src="../img/hf-09-loading-bg.png" alt=""><span class="m bob" style="--x:32.22%;--y:30%;--w:24.44%"><i></i><i></i></span></figure>
+          <figure data-id="s10"><img src="../img/hf-10-ask.png" alt=""></figure>
+          <figure data-id="s11"><img src="../img/hf-11-similar.png" alt=""></figure>
+          <figure data-id="s12"><img src="../img/hf-12-budget.png" alt=""></figure>
+          <figure data-id="s13"><img src="../img/hf-13-v3.png" alt=""></figure>
+          <figure data-id="s14"><img src="../img/hf-14-checkout.png" alt=""></figure>
+          <figure data-id="s15"><img src="../img/hf-15-done-bg.png" alt=""><span class="m hop" style="--x:9.44%;--y:59.75%;--w:17.78%"><i></i><i></i></span></figure>
+        </div>
+      </div>
+    </div>
+
+    <ul class="asks" data-r aria-label="What the brief asks of the app">
+      <li><b>Adjust</b><span>Swap, ask the mascot, swipe versions</span></li>
+      <li><b>Check fit</b><span>Using his own measurements</span></li>
+      <li><b>Ask someone</b><span>Send a link, get reactions</span></li>
+      <li><b>Pay</b><span>Sizes known, arrives in time</span></li>
+    </ul>
+  </section>
+
+  <!-- DEEP -->
+  <section class="wrap sec" id="deep">
+    <h2 data-r>Going deep <span>on the Look page</span></h2>
+    <p class="lead" data-r>The brief says go deep, not wide. I picked the Look page.</p>
+
+    <article class="deep" data-r>
+      <div class="shots one"><img src="../img/hf-02-look.png" alt="The Look page: full-width image, pieces on its right edge, buy button, suggestion chips and the companion bar." loading="lazy"></div>
+      <div class="why">
+        <p class="lab">The first layer</p>
+        <h3>What goes on the first screen?</h3>
+        <p>I'm building for a normal user, so no button here is specific to a party. The first layer has the image, the items, save, share and buy.</p>
+        <p>Buying is the primary action. Refining comes second and covers a lot: poses, accessories, similar items, budget. These sit in suggestion chips, which also show what he can ask for. Otherwise he'd be typing anything.</p>
+        <p>The image takes the full width with items on its edge. A side by side split would shrink him to about 230px.</p>
+        <p class="gave">Gave up: poses and accessories as visible buttons.</p>
+      </div>
+    </article>
+
+    <article class="deep" data-r>
+      <div class="shots two"><img src="../img/hf-09-loading.png" alt="Version 2 loading, with the previous version peeking at the left edge." loading="lazy"><img src="../img/hf-13-v3.png" alt="Version 3 of 3, ready to buy." loading="lazy"></div>
+      <div class="why">
+        <p class="lab">Versions</p>
+        <h3>Why versions instead of undo?</h3>
+        <p>Every change makes a new photo, which takes time to load. Undo and redo would also be technically heavy.</p>
+        <p>So each change is saved as a version with its own items and price. He swipes left and right between them. Buy and share apply to the one on screen.</p>
+      </div>
+    </article>
+
+    <article class="deep" data-r>
+      <div class="shots two"><img src="../img/hf-11-similar.png" alt="Similar tees laid out under the look, with the companion sitting on the tee." loading="lazy"><img class="lofi" src="../img/lf-ambiguous.png" alt="Lo-fi: the companion asks whether the budget is for the whole look or just the top." loading="lazy"></div>
+      <div class="why">
+        <p class="lab">The companion</p>
+        <h3>Do we need a chat?</h3>
+        <p>I kept the input bar and dropped the chat. The Glance mascot already feels like a living thing in the app, so when he types, it appears on the page and makes the change.</p>
+        <p>If a request is unclear, like "under ₹2,000" for the whole look or only the top, it asks him once.</p>
+        <p class="gave">Gave up: text replies and chat history.</p>
+      </div>
+    </article>
+
+    <article class="deep" data-r>
+      <div class="shots three"><img class="lofi" src="../img/lf-not-right.png" alt="Lo-fi: after thumbs down, a sheet asks whether the fit is off or it's not his style." loading="lazy"><img class="lofi" src="../img/lf-measure-length.png" alt="Lo-fi: measuring a tee that fits, in hand spans." loading="lazy"><img class="lofi" src="../img/lf-measure-width.png" alt="Lo-fi: measuring across the chest in forearms, then saving." loading="lazy"></div>
+      <div class="why">
+        <p class="lab">Honest fit</p>
+        <h3>How do we get the fit right?</h3>
+        <p>There is no way to predict an honest fit from an image. I first thought of reading it from his photos, but the only way to be sure is to check against dimensions he adds himself.</p>
+        <p>If he says the fit is off, he measures a tee he owns that fits well. No tape needed, hand spans and forearm work. It's saved and used for every look after.</p>
+        <p>"Not right?" shows up only after a thumbs down, because next to like and dislike it felt like the same button.</p>
+        <p class="gave">Gave up: a fit claim on every look.</p>
+      </div>
+    </article>
+
+    <article class="deep" data-r>
+      <div class="shots three"><img src="../img/hf-01-lock.png" alt="Lock screen with the framed crop." loading="lazy"><img class="lofi" src="../img/lf-face-on.png" alt="Lo-fi: the same lock screen with his face on." loading="lazy"><img class="lofi" src="../img/lf-weak-face.png" alt="Lo-fi: a weak face render shown as the crop." loading="lazy"></div>
+      <div class="why">
+        <p class="lab">The public lock screen</p>
+        <h3>What can strangers see, and who decides?</h3>
+        <p>Some people love having their face on the lock screen and some don't. Detecting people around isn't realistic yet and with tap to reveal a stranger can tap too. So it's a toggle: face, or a framed crop that keeps the wow.</p>
+        <p>If the AI isn't confident about the face, it shows the crop. The clock shrinks so the look gets the space.</p>
+        <p class="gave">Gave up: the full reveal at first glance in crop mode.</p>
+      </div>
+    </article>
+
+    <article class="deep" data-r>
+      <div class="shots one"><img src="../img/hf-06-lock-reactions.png" alt="Lock screen with three coloured mascots and one-word reactions beside him." loading="lazy"></div>
+      <div class="why">
+        <p class="lab">Reactions</p>
+        <h3>How do reactions come back?</h3>
+        <p>In a store you step out of the trial room and your people react. Research suggests that makes people more likely to buy.</p>
+        <p>He gets back in three ways: reactions on his lock screen, opening the app himself, or a "Was it cop or drop?" notification. Friends are told apart by mascot colour, on the lock screen and on the item.</p>
+        <p class="gave">Gave up: names and full comments, on a screen anyone can see.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- AROUND -->
+  <section class="wrap sec" id="around">
+    <h2 data-r>Around <span>the flow</span></h2>
+    <p class="lead" data-r>Screens outside the main flow, still in lo-fi.</p>
+    <div class="around">
+      <figure class="tan" data-r><img src="../img/lf-o1-photos.png" alt="" loading="lazy"><figcaption><b>Your photos</b>2 or 3 he likes himself in, with short, warm notes on how they're used.</figcaption></figure>
+      <figure class="tan" data-r><img src="../img/lf-o2-lockchoice.png" alt="" loading="lazy"><figcaption><b>Face or framed</b>He decides and can change it anytime. Framed is preselected.</figcaption></figure>
+      <figure class="tan" data-r><img src="../img/lf-o3-character.png" alt="" loading="lazy"><figcaption><b>Pick a character</b>People recognise a vibe quickly, so this gives a head start on taste.</figcaption></figure>
+      <figure class="tan" data-r><img src="../img/lf-notification.png" alt="" loading="lazy"><figcaption><b>Cop or drop?</b>A notification with the image, so he remembers the context.</figcaption></figure>
+      <figure class="tan" data-r><img src="../img/lf-friend-sent.png" alt="" loading="lazy"><figcaption><b>After a friend reacts</b>"Try it on me", only with their own photo.</figcaption></figure>
+      <figure class="tan" data-r><img src="../img/lf-closet-looks.png" alt="" loading="lazy"><figcaption><b>Closet: from your looks</b>All items from his looks.</figcaption></figure>
+      <figure class="tan" data-r><img src="../img/lf-closet-yours.png" alt="" loading="lazy"><figcaption><b>Closet: yours</b>Clothes detected from his uploaded photos. Swaps come from here.</figcaption></figure>
+      <figure class="tan" data-r><img src="../img/lf-closet-empty.png" alt="" loading="lazy"><figcaption><b>Closet: empty</b>Add more photos from the gallery, or explore looks with what he owns.</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- QUESTIONS -->
+  <section class="wrap sec" id="questions">
+    <h2 data-r>Four questions, <span>four positions</span></h2>
+    <div class="grid two">
+      <article class="card q" data-r>
+        <p class="n">1</p>
+        <h3>Why hand over a photo, and what makes it feel safe?</h3>
+        <p>He wants to see how it will look and fit on him. Short, warm notes next to the photos say how they're used, instead of a long consent form.</p>
+      </article>
+      <article class="card q" data-r>
+        <p class="n">2</p>
+        <h3>What if it doesn't look like him, or flatters more than the real fit?</h3>
+        <p>I noticed Glance putting my face on model bodies and it felt uncanny. So the look blends from his own photo and pose. Fit is checked against dimensions he adds.</p>
+        <p class="gave">Gave up a fit claim on every look</p>
+      </article>
+      <article class="card q" data-r>
+        <p class="n">3</p>
+        <h3>What can show on a public lock screen, and who decides?</h3>
+        <p>He does. Framed crop or face, with the crop until he chooses or when the face render is weak. Reactions show as colours, no names.</p>
+        <p class="gave">Gave up the full reveal at first glance</p>
+      </article>
+      <article class="card q" data-r>
+        <p class="n">4</p>
+        <h3>How does it learn taste without every look feeling the same?</h3>
+        <p>He picks the character closest to his vibe at the start. It's quicker than filling a preference form.</p>
+        <p class="gave">Gave up a preference questionnaire</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SHIFTS -->
+  <section class="wrap sec" id="shifts">
+    <h2 data-r>How the direction <span>moved</span></h2>
+    <p class="lead" data-r>What changed along the way and why.</p>
+    <ol class="shifts">
+      <li data-r><p class="lab">Who it's for</p><div class="turn"><s>A sibling or a parent</s><b>Social buying</b></div><p>The group shopping moment stood out. Gifting raised consent issues and buying for children weakened "that's me".</p></li>
+      <li data-r><p class="lab">Persona</p><div class="turn"><s>25, family function, mom's approval</s><b>Arnesh, house party</b></div><p>The mom factor added complexity. I needed a deeper problem.</p></li>
+      <li data-r><p class="lab">The problem</p><div class="turn"><s>A fit everyone likes</s><b>Where the top ends</b></div><p>He can't judge proportion without trying clothes on.</p></li>
+      <li data-r><p class="lab">Likeness</p><div class="turn"><s>His face on a model body</s><b>His own photo and pose</b></div><p>My face looked too big for the body in most angles. People upload photos they like, so I build on those.</p></li>
+      <li data-r><p class="lab">Fit</p><div class="turn"><s>Read from his photos</s><b>Checked against his own measurements</b></div><p>An image can't predict it. His measurements can check it.</p></li>
+      <li data-r><p class="lab">Privacy</p><div class="turn"><s>Detect people, or tap to reveal</s><b>One toggle, face or framed</b></div><p>Detection isn't realistic yet and strangers can tap too.</p></li>
+      <li data-r><p class="lab">Friends</p><div class="turn"><s>Send a picture and wait</s><b>A link, and the reactions come back</b></div><p>Friends react in a browser and it shows up on his lock screen.</p></li>
+      <li data-r><p class="lab">Checkout</p><div class="turn"><s>A canvas cart</s><b>One deep Look page</b></div><p>Swapping, pricing and budget moved to the page he was already on.</p></li>
+      <li data-r><p class="lab">Help</p><div class="turn"><s>A chat with the AI</s><b>A companion that acts</b></div><p>The mascot shows the change on the page.</p></li>
+      <li data-r><p class="lab">Mistakes</p><div class="turn"><s>Undo and redo</s><b>Versions he can swipe</b></div><p>New photos take time to load and undo would be technically heavy.</p></li>
+    </ol>
+  </section>
+
+  <!-- PARKED -->
+  <section class="wrap sec" id="parked">
+    <h2 data-r>Ideas I <span>parked</span></h2>
+    <p class="lead" data-r>Left out to go deep. Some came back in another form.</p>
+    <div class="parked">
+
+      <article class="pk" data-r>
+        <div class="pk-vis crew" aria-hidden="true">
+          <div><span class="m sm" style="--mc:#F5B13D"><i></i><i></i></span><em>Festive</em></div>
+          <div><span class="m sm" style="--mc:#7CC4FF"><i></i><i></i></span><em>Street</em></div>
+          <div><span class="m sm" style="--mc:#BC8CFF"><i></i><i></i></span><em>Formal</em></div>
+          <div><span class="m sm" style="--mc:#7EE0A8"><i></i><i></i></span><em>Chill</em></div>
+          <p class="say">"That jacket softens the whole look."</p>
+        </div>
+        <h3>A crew of stylist mascots</h3>
+        <p>Festive, street, formal and chill mascots giving compliments. It only imitates a group. The idea returned as mascots for real friends.</p>
+      </article>
+
+      <article class="pk" data-r>
+        <div class="pk-vis lockf" aria-hidden="true">
+          <div class="mini-lock"><b>9:41</b><div class="fcard"><span class="ph"></span><span><small>From a friend</small>Try their look?</span></div></div>
+        </div>
+        <h3>Friends' looks on your lock screen</h3>
+        <p>A friend's shared look appears on yours. It could feel intrusive and needs opt-in from both sides.</p>
+      </article>
+
+      <article class="pk" data-r>
+        <div class="pk-vis shake" aria-hidden="true"><div class="ph-out"><span></span></div><p>Shake for another look</p></div>
+        <h3>Shake to shuffle</h3>
+        <p>A nice interaction, but not core.</p>
+      </article>
+
+      <article class="pk" data-r>
+        <div class="pk-vis reveal" aria-hidden="true"><div class="tile crop"></div><span class="tap"></span><div class="tile face"></div></div>
+        <h3>Tap to reveal the face</h3>
+        <p>Crop first, tap to see the face. A stranger can tap too, so it became a toggle.</p>
+      </article>
+
+      <article class="pk" data-r>
+        <div class="pk-vis lower" aria-hidden="true">
+          <div class="col"><span class="tee ok"></span><em>Yours</em></div>
+          <div class="col"><span class="tee low"></span><em>This one</em></div>
+          <p class="say">"This top ends lower than yours"</p>
+        </div>
+        <h3>"Ends lower than yours"</h3>
+        <p>It compared a listing with a tee in his photos. Still a guess, so his own measurements replaced it.</p>
+      </article>
+
+      <article class="pk" data-r>
+        <div class="pk-vis canvas" aria-hidden="true"><span class="c1">₹1,299</span><span class="c2">₹1,799</span><span class="c3">₹2,499</span><b>Whole fit ₹5,597</b></div>
+        <h3>The cart as a canvas</h3>
+        <p>All items on one canvas with prices. This moved into the Look page.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- NOTES -->
+  <section class="wrap sec" id="notes">
+    <h2 data-r>Notes on <span>the deliverables</span></h2>
+    <div class="grid three">
+      <article class="card" data-r><h3>Lock screen</h3><p>One image, one line, one action. The crop keeps his face hidden, the line stays suggestive and the calendar gives context. Reactions come back as mascot colours.</p></article>
+      <article class="card" data-r><h3>App</h3><p>I went deep on the Look page. Buying comes first, refining sits in chips and one input bar. Each change is a version he can swipe to. Fit is checked against his measurements.</p></article>
+      <article class="card" data-r><h3>Prototype</h3><p>From first glance to order, on the path without a clear yes. That's where the design has the most to do.</p><a class="btn" href="https://www.figma.com/proto/Ilck2R6vi2imSMxdX90EJ9/?node-id=22-2&amp;starting-point-node-id=22%3A2&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener">Play the prototype</a></article>
+    </div>
+  </section>
+
+  <!-- ASSUMPTIONS -->
+  <section class="wrap sec" id="assumptions">
+    <h2 data-r>What I took <span>as given</span></h2>
+    <ul class="grid three notes">
+      <li class="card shaped" data-r>AI can get his face right most of the time with 2 or 3 photos.</li>
+      <li class="card shaped" data-r>People upload photos in which they like how they look.</li>
+      <li class="card shaped" data-r>The app knows about Saturday from his calendar.</li>
+      <li class="card shaped" data-r>His own clothes can be found in the photos he gave.</li>
+      <li class="card shaped" data-r>Only items that arrive in time are suggested.</li>
+      <li class="card shaped" data-r>Photos and products here are AI-generated stand-ins for real listings.</li>
+    </ul>
+  </section>
+
+  <section class="wrap sec" id="process">
+    <h2 data-r>The process <span>followed</span></h2>
+    <ol class="proc" data-r>
+      <li class="done"><b>Brief</b><span>Turned into a checklist</span></li>
+      <li class="done"><b>Taking it apart</b><span>Moments, inputs, lock screen, output</span></li>
+      <li class="done"><b>Personas</b><span>Explored, narrowed to Arnesh</span></li>
+      <li class="done"><b>Research</b><span>Shopping with friends, try-on trust</span></li>
+      <li class="done"><b>Three lo-fi rounds</b><span>Went wide, pulled back, then deep</span></li>
+      <li class="done"><b>A grill round</b><span>Every screen questioned</span></li>
+      <li class="done"><b>Hi-fi main flow</b><span>15 screens</span></li>
+      <li class="done"><b>Prototype</b><span>First glance to order placed</span></li>
+    </ol>
+    <a class="btn" href="https://www.figma.com/proto/Ilck2R6vi2imSMxdX90EJ9/?node-id=22-2&amp;starting-point-node-id=22%3A2&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener">Play the prototype</a>
+    <a class="btn ghost" href="https://www.figma.com/design/Ilck2R6vi2imSMxdX90EJ9" target="_blank" rel="noopener">Open the Figma file</a>
+  </section>
+</main>
+
+<footer class="wrap foot">
+  <p>AI stylist on the lock screen · a design exercise, not an official Glance or InMobi product</p>
+</footer>
+<nav class="ver" aria-label="Documentation version"><a href="../">V2</a><a href="./" aria-current="page">V1</a></nav>
+</body>
+</html>
