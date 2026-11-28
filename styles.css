@@ -1,4 +1,4 @@
-/* V2. Glance look (Manrope, purple, pill buttons, one sharp corner), dark only. V1 keeps its own copy in v1/. */
+/* V2. Glance look (Manrope, purple, pill buttons, one sharp corner), dark only. */
 :root{
   --bg:#000;--surface:#121116;--surface-2:#1b1923;--deep:#0b0a10;
   --ink:#f6f4fb;--body:#cbc7d8;--muted:#9d98ae;
@@ -53,16 +53,13 @@ p{text-wrap:pretty}
 .js [data-r]{opacity:0;transform:translateY(20px);transition:opacity .5s var(--out),transform .6s var(--out)}
 .js [data-r].in{opacity:1;transform:none}
 
-/* rail and version switch */
+/* rail */
 .rail{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:10;display:none;flex-direction:column;gap:11px}
 .rail a{display:flex;justify-content:flex-end;align-items:center;gap:10px;height:14px;font-size:12px;font-weight:600;color:var(--muted);text-decoration:none}
 .rail a::after{content:"";width:8px;height:8px;border-radius:50%;background:#3a3647;transition:width .3s var(--out),background-color .3s}
 .rail a[aria-current]{color:var(--ink)}
 .rail a[aria-current]::after{width:22px;border-radius:4px;background:var(--lilac)}
 @media (min-width:1440px){.rail{display:flex}}
-.ver{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--surface-2);box-shadow:var(--sh)}
-.ver a{display:grid;place-items:center;min-width:44px;height:36px;border-radius:999px;font-size:13px;font-weight:700;color:var(--muted);text-decoration:none}
-.ver a[aria-current]{background:var(--purple);color:#fff}
 
 /* hero */
 .hero{min-height:min(100svh,820px);display:flex;flex-direction:column;padding-top:32px;padding-bottom:48px}
@@ -221,12 +218,6 @@ li.card p{font-size:14px;line-height:1.55}
 [data-r].in .pop{animation:pop .45s cubic-bezier(.3,1.4,.5,1) calc(var(--d,0s) + .25s) both}
 [data-r].in .m.pop{animation:pop .45s cubic-bezier(.3,1.4,.5,1) calc(var(--d,0s) + .25s) both,bob 2.4s ease-in-out calc(var(--d,0s) + .75s) infinite}
 
-/* around the flow */
-.around{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px}
-.around img{width:100%;aspect-ratio:9/20;object-fit:cover;border-radius:20px;box-shadow:var(--sh)}
-.around figcaption{margin-top:14px;font-size:14px;line-height:1.55;color:var(--body)}
-.around figcaption b{display:block;color:var(--ink);font-size:15px;margin-bottom:3px}
-
 /* other ideas */
 #ideas h2{margin-bottom:32px}
 .parked{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
@@ -272,7 +263,7 @@ li.card p{font-size:14px;line-height:1.55}
 .refs li{display:flex;gap:16px;padding:18px 22px;border-radius:18px;background:var(--surface);box-shadow:var(--sh);scroll-margin-top:40px}
 .refs span{color:var(--lilac);font-weight:700}
 .refs p{font-size:14px;color:var(--body)}
-.foot{padding-top:120px;padding-bottom:96px;font-size:14px;color:var(--muted)}
+.foot{padding-top:120px;padding-bottom:48px;font-size:14px;color:var(--muted)}
 
 /* smaller screens */
 @media (max-width:1100px){
@@ -286,7 +277,7 @@ li.card p{font-size:14px;line-height:1.55}
   .ways{grid-template-columns:minmax(0,1fr)}
   .week{grid-template-columns:repeat(3,minmax(0,1fr))}
   .screens{grid-template-columns:repeat(3,minmax(0,1fr))}
-  .around,.parked{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .parked{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media (max-width:620px){
   .two,.three,.parked{grid-template-columns:minmax(0,1fr)}
@@ -301,5 +292,5 @@ li.card p{font-size:14px;line-height:1.55}
 }
 @media print{
   .js [data-r],.js [data-r] .pop{opacity:1;transform:none}
-  .rail,.ver{display:none}
+  .rail{display:none}
 }

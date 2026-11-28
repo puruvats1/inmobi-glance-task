@@ -288,7 +288,3 @@ img.lofi{outline:1px dashed #4a4559;outline-offset:-1px}
   .rail{display:none}
 }
 
-/* ---------- version switch ---------- */
-.ver{position:fixed;left:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:20;display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--surface-2);box-shadow:var(--sh)}
-.ver a{display:grid;place-items:center;min-width:44px;height:36px;border-radius:999px;font-size:13px;font-weight:700;color:var(--muted);text-decoration:none}
-.ver a[aria-current]{background:var(--purple);color:#fff}

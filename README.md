@@ -2,10 +2,10 @@
 
 A single-page design documentation, still in progress. Plain HTML, CSS and a small script: no framework, no build step.
 
-- `index.html`, `styles.css`, `main.js`: version 2 (current)
-- `v1/`: version 1, kept as it was
-- `img/`: screens used by both versions
+- `index.html`, `styles.css`, `main.js`: the page
+- `v1/`: the earlier version, kept for reference
+- `img/`: screens used by the page
 
-Switch versions with the V2 / V1 control at the bottom left of the page. To preview locally, serve the folder with any static server.
+To preview locally, serve the folder with any static server.
 
 A design exercise, not an official Glance or InMobi product.
