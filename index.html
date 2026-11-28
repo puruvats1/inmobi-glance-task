@@ -58,20 +58,25 @@
 <!-- 1 INTRO -->
 <header class="wrap hero">
   <div class="meta">
+    <p class="nav"><b>Puru Vats</b><a class="tl" href="https://www.figma.com/proto/Ilck2R6vi2imSMxdX90EJ9/?node-id=22-2&amp;starting-point-node-id=22%3A2&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener">Play the prototype <span aria-hidden="true">→</span></a><a class="tl" href="#flow">See the flow <span aria-hidden="true">→</span></a></p>
     <p><b>Glance design task</b></p>
-    <p><b>Puru Vats</b></p>
   </div>
   <div class="hero-main">
-    <div>
+    <div class="hero-copy">
       <h1>An AI stylist on the <span>lock screen</span></h1>
       <p class="lead">It suggests an outfit on you using your own photos, gets your friends' reactions and takes you to checkout.</p>
-      <a class="btn" href="https://www.figma.com/proto/Ilck2R6vi2imSMxdX90EJ9/?node-id=22-2&amp;starting-point-node-id=22%3A2&amp;scaling=contain&amp;content-scaling=fixed&amp;hide-ui=1" target="_blank" rel="noopener">Play the prototype</a>
-      <a class="btn ghost" href="#flow">See the flow</a>
     </div>
-    <div class="fan" aria-hidden="true">
-      <img src="img/hf-01-lock.png" alt="" class="f1">
-      <img src="img/hf-02-look.png" alt="" class="f2">
-      <img src="img/hf-06-lock-reactions.png" alt="" class="f3">
+    <div class="candy" aria-hidden="true">
+      <div class="fl c1"><span class="itm"><img src="img/prod-olive.png" alt=""><b>₹1,299</b></span></div>
+      <div class="fl c2"><span class="rx"><span class="m xs" style="--mc:#FF8A5C"><i></i><i></i></span>👍 <b>Love it</b></span></div>
+      <div class="fl c3"><span class="cp"><i style="background:#7EE0A8"></i>Boxier top</span></div>
+      <div class="fl c4"><span class="buy">Buy the look · ₹4,997</span></div>
+      <div class="fl c5"><span class="cal"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg><b>House party</b> Sat, 9 pm</span></div>
+      <div class="fl c6"><span class="m sm"><i></i><i></i></span></div>
+      <div class="fl c7"><span class="itm"><img src="img/prod-black.png" alt=""><b>₹699</b></span></div>
+      <div class="fl c8"><span class="rx"><span class="m xs" style="--mc:#7CC4FF"><i></i><i></i></span>🔥</span></div>
+      <div class="fl c9"><span class="ver">2 of 3</span></div>
+      <div class="fl c10"><span class="rx"><span class="m xs" style="--mc:#7EE0A8"><i></i><i></i></span>❤️</span></div>
     </div>
   </div>
 </header>
@@ -161,7 +166,7 @@
       <p class="ask">2 · What if it doesn't look like him, or flatters more than the real fit?</p>
       <h3>Build the likeness from his photo. Check the fit against his own clothes.</h3>
       <dl>
-        <dt>Likeness</dt><dd>Using Glance, I saw my face placed on model bodies. It was uncanny in most angles and the face looked too big. People upload photos they like themselves in, so the look blends from his best photo and pose and we only enhance it. When the face render is weak, the lock screen shows the framed crop.</dd>
+        <dt>Likeness</dt><dd>Using Glance, I saw my face placed on model bodies. It was uncanny in most angles and the face looked too big. People upload photos they like themselves in, so the look blends from his best photo and pose and we only enhance it. When the face render is weak, the lock screen switches to a framing without the face.</dd>
         <dt>Fit</dt><dd>There is no way to predict an honest fit from an image. If the fit is off, he dislikes the look and measures a tee that already fits him, using hand spans and his forearm. It's saved and used for every look after.</dd>
         <dt>What I considered</dt><dd>A measuring tape got too technical. Reading fit from his photos was still a guess.</dd>
       </dl>
@@ -176,14 +181,28 @@
       <p class="ask">3 · What can show on a public lock screen, and who decides?</p>
       <h3>He decides how much of him shows. The system only steps in to show less.</h3>
       <dl>
-        <dt>Who decides</dt><dd>Some people love having their face on the lock screen and some don't. So it's his toggle: face, or a framed crop that keeps the wow. Framed is preselected until he chooses and he can change it anytime.</dd>
-        <dt>What shows</dt><dd>The look gets the space and the clock shrinks around it. The line is suggestive and never names the party, the calendar reminder gives that context. Friends' reactions are mascot colours with a word or two, no names.</dd>
+        <dt>Who decides</dt><dd>Some people love having their face on the lock screen and some don't. So it's his toggle: face, or no face. No face is preselected until he chooses and he can change it anytime.</dd>
+        <dt>No face doesn't mean cut off</dt><dd>There are plenty of poses and framings in photography that never need the face: a mirror selfie with the phone in front, a shot from behind, a fashion crop at the collarbones, a backlit silhouette. He still knows it's him from his body, skin tone and build. So the system picks one of those, keeps the image aesthetic and keeps the face out.</dd>
+        <dt>What shows</dt><dd>The look gets the space and the clock shrinks around it. The line is suggestive and never names the party, the calendar gives that context. Friends' reactions float up in mascot colours, only the positive ones, no names.</dd>
         <dt>What I considered</dt><dd>Detecting people around isn't realistic yet. Tap to reveal fails because a stranger can tap too.</dd>
       </dl>
       <p class="gave">Gave up: the full reveal at first glance in crop mode.</p>
     </div>
-    <div class="pos-shots"><img src="img/hf-01-lock.png" alt="Lock screen with the framed crop, a suggestive line and a calendar reminder." loading="lazy"><img src="img/hf-06-lock-reactions.png" alt="Lock screen with coloured mascots and short reactions." loading="lazy"></div>
+    <div class="pos-shots"><img src="img/hf-01-lock.png" alt="Lock screen with a mirror selfie where the phone covers his face, a suggestive line and a calendar reminder." loading="lazy"><img src="img/hf-06-lock-reactions.png" alt="Lock screen with him seen from behind and friends' reactions floating up." loading="lazy"></div>
   </article>
+
+  <div class="frames card" data-r>
+    <div class="frames-head">
+      <p class="lab">No face, still him</p>
+      <h3>How the lock screen keeps him private without losing the wow</h3>
+    </div>
+    <ul class="frames-grid">
+      <li><img src="img/frame-mirror.png" alt="Mirror selfie where the phone covers his face." loading="lazy"><b>Mirror selfie</b><span>The phone covers the face</span></li>
+      <li><img src="img/frame-back.png" alt="Him from behind, looking at the city at dusk." loading="lazy"><b>From behind</b><span>He's looking at the city</span></li>
+      <li><img src="img/frame-seated.png" alt="Seated on steps, framed from the collarbones down." loading="lazy"><b>Fashion crop</b><span>Framed at the collarbones</span></li>
+      <li><img src="img/frame-silhouette.png" alt="Backlit against the sunset, face in shadow." loading="lazy"><b>Backlit</b><span>The sunset keeps the face in shadow</span></li>
+    </ul>
+  </div>
 
   <article class="pos" data-r>
     <div>
@@ -227,14 +246,14 @@
 
   <div class="grid two mt">
     <article class="card" data-r><p class="lab">Side flow: fit</p><ol class="path"><li>Dislike</li><li>The fit is off</li><li>Measure a tee that fits</li><li>Saved for every look</li></ol></article>
-    <article class="card" data-r><p class="lab">Side flow: face on the lock screen</p><ol class="path"><li>He picks face</li><li>Render checked</li><li>If weak</li><li>Show the framed crop</li></ol></article>
+    <article class="card" data-r><p class="lab">Side flow: face on the lock screen</p><ol class="path"><li>He picks face</li><li>Render checked</li><li>If weak</li><li>Show a framing without the face</li></ol></article>
   </div>
 
   <h3 class="subhead" data-r>What I considered</h3>
   <ul class="grid three">
     <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span><h4>Leaving the app breaks the journey</h4><p>The wait can cool the decision. The link carries the image and the reactions return to the app.</p></li>
     <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></span><h4>Friends shouldn't need effort</h4><p>They open a browser and react to the outfit or to one item.</p></li>
-    <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span><h4>Anyone can see the lock screen</h4><p>Friends are told apart by mascot colour. No names and no long comments.</p></li>
+    <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span><h4>Anyone can see the lock screen</h4><p>Only positive reactions float up, told apart by mascot colour. The full comments wait in the app.</p></li>
     <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg></span><h4>Consent</h4><p>He only shares his own look, and the shared image follows his face setting.</p></li>
     <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg></span><h4>He may not notice replies</h4><p>A notification brings the image back so he remembers the context.</p></li>
     <li class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-user"/></svg></span><h4>A normal user first</h4><p>No button is built only for a party. Sharing is one icon on the image.</p></li>
@@ -249,13 +268,13 @@
 
   <div class="story">
     <ol class="steps">
-      <li class="step" data-show="s1" data-count="1 of 15">
+      <li class="step" data-show="s1" data-count="1 of 16">
         <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span>1 · Thursday</p>
         <h3>A look shows up</h3>
         <p class="prob">He glances for two seconds, and others can see it.</p>
-        <p>The look gets the space. A suggestive line sparks the feeling without naming the party, and his calendar gives the context.</p>
+        <p>The look gets the space and never needs his face. Here it's a mirror selfie with the phone in front. The line sparks the feeling, the calendar on top gives the context and one button sits in the corner.</p>
       </li>
-      <li class="step" data-show="s2" data-count="2 of 15">
+      <li class="step" data-show="s2" data-count="2 of 16">
         <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-shirt"/></svg></span>2 · He unlocks</p>
         <h3>What goes on the first screen?</h3>
         <p class="prob">Too many options lose a normal user.</p>
@@ -267,88 +286,107 @@
         <p class="prob">A picture can't promise where a hem lands.</p>
         <p>He measures a tee that already fits him, with hand spans and his forearm. No tape needed.</p>
       </li>
-      <li class="step" data-show="s3" data-count="3 of 15">
+      <li class="step" data-show="s3" data-count="3 of 16">
         <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span>3 · He asks</p>
         <h3>Sharing sits on the image</h3>
         <p class="prob">His friends are in their chats, outside the app.</p>
         <p>One tap sends a link with the image already attached.</p>
       </li>
-      <li class="step" data-show="s4" data-count="4 of 15">
+      <li class="step" data-show="s4" data-count="4 of 16">
         <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg></span>4 · In the chat</p>
         <h3>They see it before they tap</h3>
         <p>The look sits in the message itself, so the vibe check starts there.</p>
       </li>
-      <li class="step" data-show="s5" data-count="5 of 15">
+      <li class="step" data-show="s5" data-count="5 of 16">
         <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-globe"/></svg></span>5 · A friend reacts</p>
-        <h3>To the look, or to one item</h3>
-        <p>The link opens in a browser. They can react to the whole outfit or to one item.</p>
+        <h3>An emoji and a comment</h3>
+        <p>The link opens in a browser. A friend taps a reaction, opens any item to see the product and drops a comment. Nothing else to figure out.</p>
       </li>
-      <li class="step" data-show="s6" data-count="6 of 15">
+      <li class="step" data-show="s6" data-count="6 of 16">
         <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-smile"/></svg></span>6 · Replies</p>
-        <h3>The room reacts</h3>
+        <h3>Reactions float up</h3>
         <p class="prob">Full comments on a public screen expose people.</p>
-        <p>Each friend shows up as a mascot in their own colour with a word or two. No names.</p>
+        <p>Like likes on a reel, each friend floats up in their mascot colour. Only the positive ones show here. A tap opens everything.</p>
       </li>
-      <li class="step" data-show="s7" data-count="7 of 15">
-        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span>7 · Back in the app</p>
-        <h3>The reaction sits on the item</h3>
-        <p>The green dot on the tee is the friend who wanted it boxier. The swap mark tells him he can change it.</p>
+      <li class="step" data-show="s6b" data-count="7 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg></span>7 · Comments</p>
+        <h3>Everything, in one place</h3>
+        <p>Every reaction and comment, and the item it's about. A friend's suggestion turns into a chip his stylist can use.</p>
       </li>
-      <li class="step" data-show="s8" data-count="8 of 15">
-        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg></span>8 · Swap</p>
+      <li class="step" data-show="s7" data-count="8 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-eye"/></svg></span>8 · Back in the app</p>
+        <h3>Reactions pop in, one at a time</h3>
+        <p>They land in the corner of his look. "Boxier top" waits as the first chip, and the swap mark tells him the tee can change.</p>
+      </li>
+      <li class="step" data-show="s8" data-count="9 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-swap"/></svg></span>9 · Swap</p>
         <h3>He tries a tee he owns</h3>
         <p class="prob">Friends want it boxier, and he already has one.</p>
         <p>Tap the item and pick from yours or the shop. His clothes are detected from photos he uploaded.</p>
       </li>
-      <li class="step" data-show="s9" data-count="9 of 15">
-        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span>9 · New version</p>
+      <li class="step" data-show="s9" data-count="10 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span>10 · New version</p>
         <h3>Why versions instead of undo?</h3>
         <p>Every change makes a new photo, which takes time to load. The mascot waits with him and the last version is a swipe away.</p>
       </li>
-      <li class="step" data-show="s10" data-count="10 of 15">
-        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg></span>10 · The stain</p>
+      <li class="step" data-show="s10" data-count="11 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-message"/></svg></span>11 · The stain</p>
         <h3>He asks for something similar</h3>
         <p class="prob">His tee is stained.</p>
         <p>He types into one input bar. There is no chat thread.</p>
       </li>
-      <li class="step" data-show="s11" data-count="11 of 15">
-        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"/></svg></span>11 · Similar tees</p>
+      <li class="step" data-show="s11" data-count="12 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-sparkle"/></svg></span>12 · Similar tees</p>
         <h3>The answer lands on the page</h3>
         <p>The mascot brings up similar tees under the look. If a request is unclear, it asks once.</p>
       </li>
-      <li class="step" data-show="s12" data-count="12 of 15">
-        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg></span>12 · Budget</p>
+      <li class="step" data-show="s12" data-count="13 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-wallet"/></svg></span>13 · Budget</p>
         <h3>One number for the whole look</h3>
         <p class="prob">He has a limit.</p>
         <p>"Keep the look under ₹5,000." Each option shows the new total and the ones over budget fade.</p>
       </li>
-      <li class="step" data-show="s13" data-count="13 of 15">
-        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span>13 · Version 3</p>
+      <li class="step" data-show="s13" data-count="14 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span>14 · Version 3</p>
         <h3>The one he buys</h3>
         <p>Three versions, a swipe apart. The budget stays on as a chip.</p>
       </li>
-      <li class="step" data-show="s14" data-count="14 of 15">
-        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></span>14 · Checkout</p>
+      <li class="step" data-show="s14" data-count="15 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-truck"/></svg></span>15 · Checkout</p>
         <h3>Nothing left to figure out</h3>
         <p class="prob">Delivery can miss the party.</p>
-        <p>Sizes come from his fit. He only ever saw items arriving before Saturday.</p>
+        <p>Sizes come from his fit and he can still change them. He only ever saw items arriving before Saturday.</p>
       </li>
-      <li class="step" data-show="s15" data-count="15 of 15">
-        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></span>15 · Order placed</p>
-        <h3>See you Saturday</h3>
-        <p>The order is placed and arrives Friday, before the party.</p>
+      <li class="step" data-show="s15" data-count="16 of 16">
+        <p class="lab"><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-calendar"/></svg></span>16 · Order placed</p>
+        <h3>Everything he ordered</h3>
+        <p>The outfit and a summary of the order. It arrives Friday, before the party.</p>
       </li>
     </ol>
     <div class="stage">
       <div class="phone">
-        <figure data-id="s1" class="on"><img src="img/hf-01-lock.png" alt="Lock screen with a framed look and a calendar reminder"></figure>
+        <figure data-id="s1" class="on"><img src="img/hf-01-lock.png" alt="Lock screen with a mirror selfie where the phone covers his face, the calendar on top and one button in the corner"></figure>
         <figure data-id="s2"><img src="img/hf-02-look.png" alt="Look page with items and a buy button"></figure>
         <figure data-id="sside"><img src="img/lf-measure-length.png" alt="Measuring a tee in hand spans" loading="lazy"></figure>
         <figure data-id="s3"><img src="img/hf-03-share.png" alt="Share sheet" loading="lazy"></figure>
         <figure data-id="s4"><img src="img/hf-04-chat.png" alt="The link in a chat" loading="lazy"></figure>
-        <figure data-id="s5"><img src="img/hf-05-friend.png" alt="A friend reacting in the browser" loading="lazy"></figure>
-        <figure data-id="s6"><img src="img/hf-06-lock-reactions-bg.png" alt="Lock screen with reactions" loading="lazy"><span class="m ov pop orange" style="--x:7.78%;--y:37.5%;--w:12.22%;--d:0s"><i></i><i></i></span><span class="bub pop" style="--x:22.2%;--y:36.5%;--c:#FF8A5C;--d:.15s">Cop</span><span class="m ov pop green" style="--x:6.11%;--y:48.75%;--w:12.22%;--d:.35s"><i></i><i></i></span><span class="bub pop" style="--x:20.6%;--y:47.75%;--c:#7EE0A8;--d:.5s">Boxier?</span><span class="m ov pop blue" style="--x:8.33%;--y:60%;--w:12.22%;--d:.7s"><i></i><i></i></span><span class="bub pop" style="--x:22.8%;--y:59%;--c:#7CC4FF;--d:.85s">Fire</span></figure>
-        <figure data-id="s7"><img src="img/hf-07-look-reactions.png" alt="A reaction pinned on the tee" loading="lazy"></figure>
+        <figure data-id="s5"><img src="img/hf-05-friend.png" alt="A friend's page with the look, product links, emoji reactions and a comment box" loading="lazy"></figure>
+        <figure data-id="s6"><img src="img/hf-06-lock-reactions-bg.png" alt="Lock screen with him seen from behind and reactions floating up" loading="lazy">
+          <div class="floaters">
+            <span class="fb" style="--l:30%;--d:0s"><span class="m" style="--mc:#FF8A5C"><i></i><i></i></span>👍<b>Love it</b></span>
+            <span class="fb" style="--l:52%;--d:.7s"><span class="m" style="--mc:#7CC4FF"><i></i><i></i></span>🔥</span>
+            <span class="fb" style="--l:18%;--d:1.4s"><span class="m" style="--mc:#7EE0A8"><i></i><i></i></span>❤️</span>
+            <span class="fb" style="--l:46%;--d:2.1s"><span class="m" style="--mc:#FF8A5C"><i></i><i></i></span>😍</span>
+            <span class="fb" style="--l:24%;--d:2.8s"><span class="m" style="--mc:#7CC4FF"><i></i><i></i></span>👏<b>Fire fit</b></span>
+            <span class="fb" style="--l:50%;--d:3.5s"><span class="m" style="--mc:#7EE0A8"><i></i><i></i></span>❤️</span>
+          </div>
+        </figure>
+        <figure data-id="s6b"><img src="img/hf-06b-comments.png" alt="Comments page with every reaction, the item it's about and a friend's suggestion as a chip" loading="lazy"></figure>
+        <figure data-id="s7"><img src="img/hf-07-look-reactions-bg.png" alt="The look with friends' reactions popping in at the corner" loading="lazy">
+          <span class="pill pop" style="--y:57.5%;--d:0s"><span class="m" style="--mc:#FF8A5C"><i></i><i></i></span>👍<b>Love it</b></span>
+          <span class="pill pop" style="--y:52%;--d:.8s"><span class="m" style="--mc:#7CC4FF"><i></i><i></i></span>🔥<b>Fire</b></span>
+          <span class="pill pop" style="--y:46.5%;--d:1.6s"><span class="m" style="--mc:#7EE0A8"><i></i><i></i></span>❤️</span>
+        </figure>
         <figure data-id="s8"><img src="img/hf-08-swap.png" alt="Swap sheet with his own clothes" loading="lazy"></figure>
         <figure data-id="s9"><img src="img/hf-09-loading-bg.png" alt="A new version loading" loading="lazy"><span class="m ov bob" style="--x:32.22%;--y:30%;--w:24.44%"><i></i><i></i></span></figure>
         <figure data-id="s10"><img src="img/hf-10-ask.png" alt="Asking for similar tees" loading="lazy"></figure>
@@ -356,14 +394,14 @@
         <figure data-id="s12"><img src="img/hf-12-budget.png" alt="Options within budget" loading="lazy"></figure>
         <figure data-id="s13"><img src="img/hf-13-v3.png" alt="Version three of the look" loading="lazy"></figure>
         <figure data-id="s14"><img src="img/hf-14-checkout.png" alt="Checkout" loading="lazy"></figure>
-        <figure data-id="s15"><img src="img/hf-15-done-bg.png" alt="Order placed" loading="lazy"><span class="m ov hop" style="--x:9.44%;--y:59.75%;--w:17.78%"><i></i><i></i></span></figure>
+        <figure data-id="s15"><img src="img/hf-15-done.png" alt="Order placed: the outfit and a summary of the order" loading="lazy"></figure>
       </div>
-      <div class="progress" aria-hidden="true"><span class="bar"><i></i></span><b>1 of 15</b></div>
+      <div class="progress" aria-hidden="true"><span class="bar"><i></i></span><b>1 of 16</b></div>
     </div>
   </div>
 
   <div class="grid three mt">
-    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><h3>Lock screen</h3><p>One image, one line, one action. The crop hides his face, the line stays suggestive and the calendar gives context. Reactions come back as mascot colours.</p></article>
+    <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg></span><h3>Lock screen</h3><p>One image, one line, one action. The framing never needs his face, the line stays suggestive and the calendar gives context. Positive reactions float back up in mascot colours.</p></article>
     <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-layers"/></svg></span><h3>App</h3><p>I went deep on the Look page. Buying comes first, refining sits in chips and one input bar. Each change is a version he can swipe to. Fit is checked against his measurements.</p></article>
     <article class="card" data-r><span class="tile"><svg class="ic" aria-hidden="true"><use href="#i-link"/></svg></span><h3>Prototype</h3><p>From first glance to order, on the path without a clear yes. That's where the design has the most to do.</p></article>
   </div>
